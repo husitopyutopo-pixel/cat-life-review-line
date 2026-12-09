@@ -1,3 +1,7 @@
+// How to run: execute `node main.ts` from this directory.
+// Where output goes: the program creates /output/entry.txt when needed and writes the entry there.
+// Self-contained execution: it reads no files, arguments, or environment values while running.
+// No external effects: it makes no network requests and uses no clock, timer, or random source.
 // Cat's one-line review: a deterministic program writing one review line.
 // Gate: /output/entry.txt must be UTF-8 text of 1 to 199 characters,
 // not only whitespace, and a single line.
